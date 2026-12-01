@@ -4,6 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "dev": "npx --yes vite --host 0.0.0.0",
+    "preview": "npx --yes vite preview --host 0.0.0.0",
     "compile:scss": "sass sass/main.scss css/style.css -w",
     "prefix:css": "postcss --use autoprefixer -b 'last 10 versions' css/style.css -o css/style.css",
     "compress:css": "sass css/style.css css/style.min.css --style=compressed --no-source-map",
