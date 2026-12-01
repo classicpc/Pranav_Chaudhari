@@ -6,7 +6,7 @@
   "scripts": {
     "compile:scss": "sass sass/main.scss css/style.css -w",
     "prefix:css": "postcss --use autoprefixer -b 'last 10 versions' css/style.css -o css/style.css",
-    "compress:css": "node-sass css/style.css css/style.css --output-style compressed",
+    "compress:css": "sass css/style.css css/style.min.css --style=compressed --no-source-map",
     "build": "npm-run-all prefix:css compress:css"
   },
   "author": "",

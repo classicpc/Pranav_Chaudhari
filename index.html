@@ -3,380 +3,135 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Pranav Chaudhari</title>
-    <meta name="description" content="Portfolio" />
-
-    <link rel="stylesheet" href="css/style.css" />
-
+    <meta name="description" content="Pranav Chaudhari — Software Engineering student building reliable, intelligent software." />
+    <meta name="theme-color" content="#0a0f14" />
+    <title>Pranav Chaudhari | Software Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700;900&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <header class="header">
-      <div class="header__content">
-        <div class="header__logo-container">
-          <div class="header__logo-img-cont">
-            <img
-              src="./assets/png/pranav_chaudhari.png"
-              alt="Pranav Chaudhari Logo Image"
-              class="header__logo-img"
-            />
-          </div>
-          <span class="header__logo-sub">Pranav Chaudhari</span>
-        </div>
-        <div class="header__main">
-          <ul class="header__links">
-            <li class="header__link-wrapper">
-              <a href="./index.html" class="header__link"> Home </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#about" class="header__link">About </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#projects" class="header__link">
-                Projects
-              </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#contact" class="header__link"> Contact </a>
-            </li>
-          </ul>
-          <div class="header__main-ham-menu-cont">
-            <img
-              src="./assets/svg/ham-menu.svg"
-              alt="hamburger menu"
-              class="header__main-ham-menu"
-            />
-            <img
-              src="./assets/svg/ham-menu-close.svg"
-              alt="hamburger menu close"
-              class="header__main-ham-menu-close d-none"
-            />
-          </div>
-        </div>
-      </div>
-      <div class="header__sm-menu">
-        <div class="header__sm-menu-content">
-          <ul class="header__sm-menu-links">
-            <li class="header__sm-menu-link">
-              <a href="./index.html"> Home </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#about"> About </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#projects"> Projects </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#contact"> Contact </a>
-            </li>
-          </ul>
-        </div>
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="#home" aria-label="Pranav Chaudhari home">
+          <span class="brand-mark">PC</span>
+          <span class="brand-copy"><strong>Pranav Chaudhari</strong><small>Software Engineering</small></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+          <span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+          <a class="nav-link is-active" href="#home">Home</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#experience">Experience</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#education">Education</a>
+          <a class="nav-link nav-link--contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+        </nav>
       </div>
     </header>
-    <section class="home-hero">
-      <div class="home-hero__content">
-        <h1 class="heading-primary">Hey, My name is Pranav Chaudhari</h1>
-        <div class="home-hero__info">
-          <p class="text-primary">
-          A Passionate Software Engineer crafting efficient and scalable software solutions, continuously exploring new technologies to drive innovation and success.
-          </p>
-        </div>
-        <div class="home-hero__cta">
-          <a href="./#projects" class="btn btn--bg">Projects</a>
-        </div>
-      </div>
-      <div class="home-hero__socials">
-        <div class="home-hero__social">
-          <a href="https://www.linkedin.com/in/pranav-chaudhari-swe/" class="home-hero__social-icon-link">
-            <img
-              src="./assets/png/linkedin-ico.png"
-              alt="icon"
-              class="home-hero__social-icon"
-            />
-          </a>
-        </div>
-        <div class="home-hero__social">
-          <a href="https://github.com/classicpc" class="home-hero__social-icon-link">
-            <img
-              src="./assets/png/github-ico.png"
-              alt="icon"
-              class="home-hero__social-icon"
-            />
-          </a>
-        </div>
-      
-        <div class="home-hero__social">
-          <a
-            href="https://www.instagram.com/_classic_pc_/"
-            class="home-hero__social-icon-link home-hero__social-icon-link--bd-none"
-          >
-            <img
-              src="./assets/png/insta-ico.png"
-              alt="icon"
-              class="home-hero__social-icon"
-            />
-          </a>
-        </div>
-      </div>
-      <div class="home-hero__mouse-scroll-cont">
-        <div class="mouse"></div>
-      </div>
-    </section>
-    <section id="about" class="about sec-pad">
-      <div class="main-container">
-        <h2 class="heading heading-sec heading-sec__mb-med">
-          <span class="heading-sec__main">About Me</span>
-          <span class="heading-sec__sub">
-            Here you will find more information about me, what I do, and my current skills mostly in terms of programming and technology
-          </span>
-        </h2>
-        <div class="about__content">
-          <div class="about__content-main">
-            <h3 class="about__content-title">Get to know me!</h3>
-            <div class="about__content-details">
-              <p class="about__content-details-para">
-                Hey! It's <strong>Pranav</strong>, and I'm a  
-                <strong>Software Engineering Student</strong> passionate about coding  
-                and problem-solving. I love exploring different programming languages,  
-                algorithms, and software development techniques to build  
-                <strong>efficient and scalable applications</strong>.
-              </p>
-              <p class="about__content-details-para">
-                I'm constantly learning and sharing knowledge about software development,  
-                data structures, and new technologies. Feel free to  
-                <strong>connect</strong> with me on LinkedIn and GitHub to check out  
-                my projects and ideas. If you have an exciting opportunity,  
-                <strong>let's connect!</strong>
-              </p>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
+        <div class="container hero-layout">
+          <div class="hero-content reveal">
+            <p class="eyebrow"><span class="status-dot"></span> Open to software engineering opportunities</p>
+            <h1>Building intelligent software.<br /><em>Engineering real-world solutions.</em></h1>
+            <p class="hero-lede">I’m Pranav, a fourth-year Software Engineering student focused on building dependable applications, data workflows, and thoughtful digital experiences.</p>
+            <div class="hero-actions">
+              <a class="button button--primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+              <a class="button button--quiet" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
             </div>
-            
-            <a href="./#contact" class="btn btn--med btn--theme dynamicBgClr"
-              >Contact</a
-            >
-          </div>
-          <div class="about__content-skills">
-            <h3 class="about__content-title">My Skills</h3>
-            <div class="skills">
-              <div class="skills__category">Programming Languages</div>
-              <div class="skills__skill">Java</div>
-              <div class="skills__skill">Python</div>
-              <div class="skills__skill">C/C++</div>
-              <div class="skills__skill">SQL</div>
-              <div class="skills__skill">JavaScript</div>
-              <div class="skills__skill">HTML/CSS</div>
-              <div class="skills__skill">PHP</div>
-
-              <div class="skills__category">Development & Tools</div>
-              <div class="skills__skill">DBT</div>
-              <div class="skills__skill">Git/GitHub</div>
-              <div class="skills__skill">Docker</div>
-              
-
-              <div class="skills__category">Software & Platforms</div>
-              <div class="skills__skill">Snowflake</div>
-              <div class="skills__skill">Informatica/Dataiku</div>
-              <div class="skills__skill">VS Code/Visual Studio</div>
-              <div class="skills__skill">SolidWorks</div>
-              <div class="skills__skill">Maple</div>
-              <div class="skills__skill">MATLAB</div>
-              <div class="skills__skill">CAPSTONE</div>
-              <div class="skills__skill">Visual Paradigm</div>
-              
-
-            
-
+            <div class="hero-meta">
+              <span>Based in Ontario, Canada</span><span class="meta-line"></span><span>Graduating April 2027</span>
             </div>
           </div>
+          <div class="terminal-card reveal reveal--delay" aria-label="A terminal-style introduction">
+            <div class="terminal-topbar"><span class="terminal-dots"><i></i><i></i><i></i></span><span class="terminal-title">pranav@portfolio ~ </span><span class="terminal-status">● online</span></div>
+            <div class="terminal-body">
+              <p><span class="terminal-prompt">$</span> whoami</p>
+              <p class="terminal-output">software_engineering_student</p>
+              <p><span class="terminal-prompt">$</span> focus --current</p>
+              <p class="terminal-output">scalable systems · data · ai</p>
+              <p><span class="terminal-prompt">$</span> cat principles.txt</p>
+              <p class="terminal-output terminal-output--muted">make it clear.<br />make it reliable.<br />make it useful.</p>
+              <p><span class="terminal-prompt">$</span> <span class="terminal-cursor"></span></p>
+            </div>
+            <div class="terminal-footer"><span>01</span><span>04</span><span>ship with intent</span></div>
+          </div>
         </div>
-      </div>
-    </section>
-    <section id="projects" class="projects sec-pad">
-      <div class="main-container">
-        <h2 class="heading heading-sec heading-sec__mb-bg">
-          <span class="heading-sec__main">Projects</span>
-          <span class="heading-sec__sub">
-            Here you will find some of the personal projects that I created with each project containing its own case study
-          </span>
-        </h2>
+        <a class="scroll-cue" href="#about"><span>Scroll to explore</span><span class="scroll-arrow">↓</span></a>
+      </section>
 
-        <div class="projects__content">
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img
-                src="/assets/png/project_1.png"
-                alt="Software Screenshot"
-                class="projects__row-img"
-                loading="lazy"
-              />
-            </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">Pranav Chaudhari</h3>
-              <p class="projects__row-content-desc">
-               Pranav Chaudhari is a successful portfolio project that I built, showcasing my skills and work in software engineering. It is used as inspiration by developers worldwide.
-              </p>
-              <a
-                href="./project-1.html"
-                class="btn btn--med btn--theme dynamicBgClr"
-                target="_blank"
-                >Case Study</a
-              >
-            </div>
-          </div>
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img
-                src="/assets/png/project_2.png"
-                alt="Software Screenshot"
-                class="projects__row-img"
-                loading="lazy"
-              />
-            </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">Airport Management System</h3>
-              <p class="projects__row-content-desc">
-              Airport Management System is a powerful, object-oriented solution designed to streamline airport operations. It optimizes flight scheduling, airline management, and pilot assignments, making aviation management more efficient and scalable.
-              </p>
-              <a
-                href="./project-2.html"
-                class="btn btn--med btn--theme dynamicBgClr"
-                target="_blank"
-                >Case Study</a
-              >
-            </div>
-          </div>
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img
-                src="/assets/png/project_3.png"
-                alt="Software Screenshot"
-                class="projects__row-img"
-                loading="lazy"
-              />
-            </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">Plan Grid</h3>
-              <p class="projects__row-content-desc">
-              Plan Grid is an intuitive task board application I developed, enabling efficient task management with drag-and-drop functionality, task editing, and persistent storage for a smooth user experience.
-              </p>
-              <a
-                href="./project-3.html"
-                class="btn btn--med btn--theme dynamicBgClr"
-                target="_blank"
-                >Case Study</a
-              >
-            </div>
-          </div>
-          
+      <section class="intro-strip" aria-label="Portfolio summary">
+        <div class="container intro-grid">
+          <p>Turning complex problems<br /><strong>into useful systems.</strong></p>
+          <div class="intro-stat"><strong>2022—27</strong><span>Software engineering<br />at Ontario Tech</span></div>
+          <div class="intro-stat"><strong>01</strong><span>Industry experience<br />at Sanofi</span></div>
+          <div class="intro-stat"><strong>∞</strong><span>Curiosity for better<br />ways to build</span></div>
         </div>
-      </div>
-    </section>
-    <section id="contact" class="contact sec-pad dynamicBg">
-      <div class="main-container">
-        <h2 class="heading heading-sec heading-sec__mb-med">
-          <span class="heading-sec__main heading-sec__main--lt">Contact</span>
-          <span class="heading-sec__sub heading-sec__sub--lt">
-            Feel free to Contact me by submitting the form below and I will get back to you as soon as possible
-          </span>
-        </h2>
-        <div class="contact__form-container">
-          <form action="#" class="contact__form" netlify>
-            <div class="contact__form-field">
-              <label class="contact__form-label" for="name">Name</label>
-              <input
-                required
-                placeholder="Enter Your Name"
-                type="text"
-                class="contact__form-input"
-                name="name"
-                id="name"
-              />
-            </div>
-            <div class="contact__form-field">
-              <label class="contact__form-label" for="email">Email</label>
-              <input
-                required
-                placeholder="Enter Your Email"
-                type="text"
-                class="contact__form-input"
-                name="email"
-                id="email"
-              />
-            </div>
-            <div class="contact__form-field">
-              <label class="contact__form-label" for="message">Message</label>
-              <textarea
-                required
-                cols="30"
-                rows="10"
-                class="contact__form-input"
-                placeholder="Enter Your Message"
-                name="message"
-                id="message"
-              ></textarea>
-            </div>
-            <button type="submit" class="btn btn--theme contact__btn">
-              Submit
-            </button>
-          </form>
-        </div>
-      </div>
-    </section>
-    <footer class="main-footer">
-      <div class="main-container">
-        <div class="main-footer__upper">
-          <div class="main-footer__row main-footer__row-1">
-            <h2 class="heading heading-sm main-footer__heading-sm">
-              <span>Social</span>
-            </h2>
-            <div class="main-footer__social-cont">
-              <a target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/pranav-chaudhari-swe/">
-                <img
-                  class="main-footer__icon"
-                  src="./assets/png/linkedin-ico.png"
-                  alt="icon"
-                />
-              </a>
-              <a target="_blank" rel="noreferrer" href="https://www.github.com/classicpc">
-                <img
-                  class="main-footer__icon"
-                  src="./assets/png/github-ico.png"
-                  alt="icon"
-                />
-              </a>
-              <a target="_blank" rel="noreferrer" href="https://www.instagram.com/_classic_pc_/">
-                <img
-                  class="main-footer__icon main-footer__icon--mr-none"
-                  src="./assets/png/insta-ico.png"
-                  alt="icon"
-                />
-              </a>
-            </div>
-          </div>
-          <div class="main-footer__row main-footer__row-2">
-            <h4 class="heading heading-sm text-lt">Pranav Chaudhari</h4>
-            <p class="main-footer__short-desc">
-              A Problem-Solving Enthusiast building robust and optimized applications, ensuring seamless user experiences that contribute to the success of the overall product
-            </p>
-          </div>
-        </div>
+      </section>
 
-        
-        <div class="main-footer__lower">
-          &copy; Copyright 2025. Made by Pranav Chaudhari
-          
+      <section class="section section--light" id="about">
+        <div class="container about-layout">
+          <div class="section-intro reveal"><p class="section-kicker">01 / About</p><h2>Curious by nature.<br /><span>Precise by practice.</span></h2></div>
+          <div class="about-copy reveal reveal--delay">
+            <p class="lead-copy">I’m a Software Engineering student who enjoys the space between a messy problem and an elegant solution.</p>
+            <p>My interests span full-stack development, data engineering, artificial intelligence, and distributed systems. I like understanding how the pieces fit together — then building software that is easy to use, dependable under pressure, and ready to grow.</p>
+            <p>Through coursework, personal projects, and my Data Engineer Co-op at Sanofi, I’ve developed a practical approach to engineering: ask better questions, communicate clearly, and sweat the details that make a product feel trustworthy.</p>
+            <a class="text-link" href="#experience">See my experience <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
-      </div>
-    </footer>
+      </section>
 
+      <section class="section section--dark" id="experience">
+        <div class="container">
+          <div class="section-heading-row reveal"><div><p class="section-kicker section-kicker--light">02 / Experience</p><h2>Learning in the<br /><span>real world.</span></h2></div><p class="section-note">A closer look at the work<br />behind the work.</p></div>
+          <article class="experience-card reveal reveal--delay">
+            <div class="experience-date"><span>Industry experience</span><small>Data Engineer Co-op</small></div>
+            <div class="experience-main"><div class="experience-heading"><div><p class="experience-company">Sanofi</p><h3>Data Engineer Co-op</h3></div><span class="experience-index">01</span></div><p>Developed and maintained data engineering workflows supporting enterprise software license management. Worked across pipeline development, data transformation, automation, and reporting to make usage data more reliable and useful.</p><ul class="experience-list"><li>Built and optimized ETL workflows using Snowflake SQL and dbt.</li><li>Developed automated workflows in Dataiku and integrated enterprise APIs.</li><li>Explored AI/LLM capabilities for license-name standardization.</li></ul><div class="tag-row"><span>Snowflake</span><span>dbt</span><span>Dataiku</span><span>APIs</span><span>AI / LLMs</span></div></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--light skills-section" id="skills">
+        <div class="container">
+          <div class="section-heading-row reveal"><div><p class="section-kicker">03 / Toolkit</p><h2>Tools for turning<br /><span>ideas into systems.</span></h2></div><p class="section-note section-note--dark">A practical toolkit shaped<br />by real projects.</p></div>
+          <div class="skills-grid">
+            <article class="skill-group reveal"><div class="skill-number">01</div><h3>Languages</h3><p>Writing the logic behind useful products and reliable data.</p><div class="tag-row"><span>Python</span><span>Java</span><span>C / C++</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>HTML / CSS</span><span>PHP</span><span>Bash</span></div></article>
+            <article class="skill-group reveal reveal--delay"><div class="skill-number">02</div><h3>Development</h3><p>Building clear interfaces and services that work together.</p><div class="tag-row"><span>React</span><span>Node.js</span><span>Spring Boot</span><span>REST APIs</span><span>Full-stack</span><span>Git / GitHub</span></div></article>
+            <article class="skill-group reveal"><div class="skill-number">03</div><h3>Data & AI</h3><p>Making complex information easier to trust, use, and act on.</p><div class="tag-row"><span>Snowflake</span><span>dbt</span><span>Dataiku</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Machine learning</span><span>LLMs</span></div></article>
+            <article class="skill-group reveal reveal--delay"><div class="skill-number">04</div><h3>DevOps & delivery</h3><p>Supporting repeatable development from first commit to release.</p><div class="tag-row"><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>CI / CD</span><span>Cloud technologies</span></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--warm projects-section" id="projects">
+        <div class="container">
+          <div class="section-heading-row reveal"><div><p class="section-kicker">04 / Selected work</p><h2>Projects with a<br /><span>point of view.</span></h2></div><p class="section-note section-note--dark">A few things I’ve designed,<br />built, and learned from.</p></div>
+          <div class="projects-list">
+            <article class="project-card project-card--featured reveal"><div class="project-visual project-visual--one"><img src="./assets/png/project_1.png" alt="Screenshot of Pranav Chaudhari portfolio" loading="lazy" /><span class="project-visual-label">Personal site</span></div><div class="project-info"><div><p class="project-type">01 — Portfolio</p><h3>Pranav Chaudhari</h3><p>A personal portfolio designed to make engineering work clear, approachable, and memorable — with a focus on the thinking behind each project.</p></div><div class="project-bottom"><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Sass</span></div><a class="project-link" href="./project-1.html" aria-label="View portfolio case study">View case study <span aria-hidden="true">↗</span></a></div></div></article>
+            <article class="project-card reveal"><div class="project-visual project-visual--two"><img src="./assets/png/project_2.png" alt="Screenshot of Airport Management System" loading="lazy" /><span class="project-visual-label">Object-oriented system</span></div><div class="project-info"><div><p class="project-type">02 — Systems</p><h3>Airport Management System</h3><p>An object-oriented system for coordinating flights, airlines, and pilot assignments with a structured, scalable approach.</p></div><div class="project-bottom"><div class="tag-row"><span>Java</span><span>OOP</span><span>UML</span></div><a class="project-link" href="./project-2.html" aria-label="View Airport Management System case study">View case study <span aria-hidden="true">↗</span></a></div></div></article>
+            <article class="project-card reveal reveal--delay"><div class="project-visual project-visual--three"><img src="./assets/png/project_3.png" alt="Screenshot of Plan Grid task board" loading="lazy" /><span class="project-visual-label">Productivity tool</span></div><div class="project-info"><div><p class="project-type">03 — Web application</p><h3>Plan Grid</h3><p>A task board built for a smoother planning loop, bringing drag-and-drop organization and persistent storage into one focused workspace.</p></div><div class="project-bottom"><div class="tag-row"><span>JavaScript</span><span>HTML</span><span>CSS</span></div><a class="project-link" href="./project-3.html" aria-label="View Plan Grid case study">View case study <span aria-hidden="true">↗</span></a></div></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light education-section" id="education">
+        <div class="container education-layout"><div class="section-intro reveal"><p class="section-kicker">05 / Education</p><h2>Grounded in<br /><span>the fundamentals.</span></h2></div><div class="education-card reveal reveal--delay"><div class="education-year">2022<br /><span>—</span><br />2027</div><div><p class="education-school">Ontario Tech University</p><h3>Bachelor of Engineering (Honours)</h3><p class="education-program">Software Engineering</p><p class="education-detail">Expected graduation: April 2027</p></div></div></div>
+      </section>
+
+      <section class="contact-section section" id="contact">
+        <div class="contact-orbit" aria-hidden="true"></div><div class="container contact-layout"><div class="contact-copy reveal"><p class="section-kicker section-kicker--light">06 / Contact</p><h2>Let’s build something<br /><em>worth talking about.</em></h2><p>Whether you’re hiring, collaborating, or just want to compare notes on software and systems, I’d be glad to hear from you.</p><p class="resume-note">Resume available upon request.</p><div class="contact-links"><a href="https://www.linkedin.com/in/pranav-chaudhari-swe/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/classicpc" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="https://www.instagram.com/_classic_pc_/" target="_blank" rel="noreferrer">Instagram <span>↗</span></a></div></div><form class="contact-form reveal reveal--delay" name="contact" method="POST" data-netlify="true"><input type="hidden" name="form-name" value="contact" /><div class="form-field"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Jane Smith" required /></div><div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="jane@example.com" required /></div><div class="form-field"><label for="message">What’s on your mind?</label><textarea id="message" name="message" rows="4" placeholder="Tell me a little about it..." required></textarea></div><button class="button button--primary button--submit" type="submit">Send message <span aria-hidden="true">↗</span></button></form></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-row"><p>© <span data-current-year>2026</span> Pranav Chaudhari</p><p>Designed & built with intention.</p><a href="#home" aria-label="Back to top">Back to top ↑</a></div></footer>
     <script src="./index.js"></script>
   </body>
 </html>
