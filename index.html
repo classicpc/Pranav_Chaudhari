@@ -21,7 +21,7 @@
     <header class="site-header">
       <div class="container nav-shell">
         <a class="brand" href="#home" aria-label="Pranav Chaudhari home">
-          <span class="brand-mark">PC</span>
+          <span class="brand-mark"><img src="./assets/png/pranav_chaudhari.png" alt="Pranav Chaudhari" /></span>
           <span class="brand-copy"><strong>Pranav Chaudhari</strong><small>Software Engineering</small></span>
         </a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
@@ -29,11 +29,14 @@
         </button>
         <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
           <a class="nav-link is-active" href="#home">Home</a>
+          <a class="nav-link" href="#resume">Resume</a>
           <a class="nav-link" href="#about">About</a>
           <a class="nav-link" href="#experience">Experience</a>
           <a class="nav-link" href="#skills">Skills</a>
           <a class="nav-link" href="#projects">Projects</a>
           <a class="nav-link" href="#education">Education</a>
+          <a class="nav-link" href="#leadership">Leadership</a>
+          <a class="nav-link" href="#volunteer">Volunteer</a>
           <a class="nav-link nav-link--contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
@@ -83,6 +86,28 @@
         </div>
       </section>
 
+      <section class="section section--light resume-section" id="resume">
+        <div class="container">
+          <div class="section-heading-row reveal">
+            <div><p class="section-kicker">00 / Resume</p><h2>The full picture,<br /><span>on one page.</span></h2></div>
+            <p class="section-note section-note--dark">Experience, skills, and<br />education at a glance.</p>
+          </div>
+
+          <div class="resume-sheet reveal reveal--delay">
+            <div class="resume-actions">
+              <a class="button button--quiet-dark" href="./Resume.pdf" target="_blank" rel="noreferrer">Open in new tab <span aria-hidden="true">↗</span></a>
+              <a class="button button--primary" href="./Resume.pdf" download>Download PDF <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="resume-viewer">
+              <object data="./Resume.pdf#view=FitH" type="application/pdf" aria-label="Pranav Chaudhari resume">
+                <iframe src="./Resume.pdf#view=FitH" title="Pranav Chaudhari resume" loading="lazy"></iframe>
+              </object>
+            </div>
+            <p class="resume-fallback">Can’t see the resume above? <a href="./Resume.pdf" target="_blank" rel="noreferrer">Open the PDF directly</a>.</p>
+          </div>
+        </div>
+      </section>
+
       <section class="section section--light" id="about">
         <div class="container about-layout">
           <div class="section-intro reveal"><p class="section-kicker">01 / About</p><h2>Curious by nature.<br /><span>Precise by practice.</span></h2></div>
@@ -99,8 +124,8 @@
         <div class="container">
           <div class="section-heading-row reveal"><div><p class="section-kicker section-kicker--light">02 / Experience</p><h2>Learning in the<br /><span>real world.</span></h2></div><p class="section-note">A closer look at the work<br />behind the work.</p></div>
           <article class="experience-card reveal reveal--delay">
-            <div class="experience-date"><span>Industry experience</span><small>Data Engineer Co-op</small></div>
-            <div class="experience-main"><div class="experience-heading"><div><p class="experience-company">Sanofi</p><h3>Data Engineer Co-op</h3></div><span class="experience-index">01</span></div><p>Developed and maintained data engineering workflows supporting enterprise software license management. Worked across pipeline development, data transformation, automation, and reporting to make usage data more reliable and useful.</p><ul class="experience-list"><li>Built and optimized ETL workflows using Snowflake SQL and dbt.</li><li>Developed automated workflows in Dataiku and integrated enterprise APIs.</li><li>Explored AI/LLM capabilities for license-name standardization.</li></ul><div class="tag-row"><span>Snowflake</span><span>dbt</span><span>Dataiku</span><span>APIs</span><span>AI / LLMs</span></div></div>
+            <div class="experience-date"><span>Sep 2024 — Aug 2025</span><small>Toronto, ON</small></div>
+            <div class="experience-main"><div class="experience-heading"><div><p class="experience-company">Sanofi</p><h3>Data Engineer Co-op</h3></div><span class="experience-index">01</span></div><p>Built and maintained enterprise-scale data engineering workflows for global software license management — spanning pipeline development, transformation, automation, and executive reporting to make usage data reliable and actionable.</p><ul class="experience-list"><li>Designed enterprise-scale ETL pipelines in Dataiku, dbt, and Snowflake for high-volume global usage data.</li><li>Integrated REST APIs, shared databases, and ServiceNow into end-to-end workflows, improving data completeness.</li><li>Developed automated executive dashboards and license-utilization reports supporting multi-million-dollar contract renewals.</li><li>Optimized Snowflake schema architecture and complex SQL transformations, improving scalability and cutting compute cost.</li><li>Integrated Active Directory identity data for user-level tracking, audit readiness, and role-based consumption analysis.</li><li>Built AI chatbots with Snowflake Cortex, enabling natural-language querying of enterprise datasets.</li></ul><div class="tag-row"><span>Snowflake</span><span>dbt</span><span>Dataiku</span><span>SQL</span><span>REST APIs</span><span>ServiceNow</span><span>Active Directory</span><span>Snowflake Cortex</span></div></div>
           </article>
         </div>
       </section>
@@ -110,9 +135,9 @@
           <div class="section-heading-row reveal"><div><p class="section-kicker">03 / Toolkit</p><h2>Tools for turning<br /><span>ideas into systems.</span></h2></div><p class="section-note section-note--dark">A practical toolkit shaped<br />by real projects.</p></div>
           <div class="skills-grid">
             <article class="skill-group reveal"><div class="skill-number">01</div><h3>Languages</h3><p>Writing the logic behind useful products and reliable data.</p><div class="tag-row"><span>Python</span><span>Java</span><span>C / C++</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>HTML / CSS</span><span>PHP</span><span>Bash</span></div></article>
-            <article class="skill-group reveal reveal--delay"><div class="skill-number">02</div><h3>Development</h3><p>Building clear interfaces and services that work together.</p><div class="tag-row"><span>React</span><span>Node.js</span><span>Spring Boot</span><span>REST APIs</span><span>Full-stack</span><span>Git / GitHub</span></div></article>
-            <article class="skill-group reveal"><div class="skill-number">03</div><h3>Data & AI</h3><p>Making complex information easier to trust, use, and act on.</p><div class="tag-row"><span>Snowflake</span><span>dbt</span><span>Dataiku</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Machine learning</span><span>LLMs</span></div></article>
-            <article class="skill-group reveal reveal--delay"><div class="skill-number">04</div><h3>DevOps & delivery</h3><p>Supporting repeatable development from first commit to release.</p><div class="tag-row"><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>CI / CD</span><span>Cloud technologies</span></div></article>
+            <article class="skill-group reveal reveal--delay"><div class="skill-number">02</div><h3>Development</h3><p>Building clear interfaces and services that work together.</p><div class="tag-row"><span>Spring Boot</span><span>REST APIs</span><span>Microservices</span><span>React</span><span>Node.js</span><span>Full-stack</span><span>Maven</span><span>Git / GitHub</span></div></article>
+            <article class="skill-group reveal"><div class="skill-number">03</div><h3>Data & AI</h3><p>Making complex information easier to trust, use, and act on.</p><div class="tag-row"><span>Snowflake</span><span>dbt</span><span>Dataiku</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Scikit-Learn</span><span>Data governance</span><span>LLMs</span></div></article>
+            <article class="skill-group reveal reveal--delay"><div class="skill-number">04</div><h3>Cloud, DevOps & tools</h3><p>Supporting repeatable development from first commit to release.</p><div class="tag-row"><span>GCP</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>CI / CD</span><span>Linux</span><span>MATLAB</span><span>SolidWorks</span></div></article>
           </div>
         </div>
       </section>
@@ -124,16 +149,43 @@
             <article class="project-card project-card--featured reveal"><div class="project-visual project-visual--one"><img src="./assets/png/project_1.png" alt="Screenshot of Pranav Chaudhari portfolio" loading="lazy" /><span class="project-visual-label">Personal site</span></div><div class="project-info"><div><p class="project-type">01 — Portfolio</p><h3>Pranav Chaudhari</h3><p>A personal portfolio designed to make engineering work clear, approachable, and memorable — with a focus on the thinking behind each project.</p></div><div class="project-bottom"><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Sass</span></div><a class="project-link" href="./project-1.html" aria-label="View portfolio case study">View case study <span aria-hidden="true">↗</span></a></div></div></article>
             <article class="project-card reveal"><div class="project-visual project-visual--two"><img src="./assets/png/project_2.png" alt="Screenshot of Airport Management System" loading="lazy" /><span class="project-visual-label">Object-oriented system</span></div><div class="project-info"><div><p class="project-type">02 — Systems</p><h3>Airport Management System</h3><p>An object-oriented system for coordinating flights, airlines, and pilot assignments with a structured, scalable approach.</p></div><div class="project-bottom"><div class="tag-row"><span>Java</span><span>OOP</span><span>UML</span></div><a class="project-link" href="./project-2.html" aria-label="View Airport Management System case study">View case study <span aria-hidden="true">↗</span></a></div></div></article>
             <article class="project-card reveal reveal--delay"><div class="project-visual project-visual--three"><img src="./assets/png/project_3.png" alt="Screenshot of Plan Grid task board" loading="lazy" /><span class="project-visual-label">Productivity tool</span></div><div class="project-info"><div><p class="project-type">03 — Web application</p><h3>Plan Grid</h3><p>A task board built for a smoother planning loop, bringing drag-and-drop organization and persistent storage into one focused workspace.</p></div><div class="project-bottom"><div class="tag-row"><span>JavaScript</span><span>HTML</span><span>CSS</span></div><a class="project-link" href="./project-3.html" aria-label="View Plan Grid case study">View case study <span aria-hidden="true">↗</span></a></div></div></article>
+            <article class="project-card reveal"><div class="project-visual project-visual--two"><span class="project-visual-label">Full-stack app</span></div><div class="project-info"><div><p class="project-type">04 — Web application</p><h3>To-Do List</h3><p>A task manager with due dates, priority ordering, and drag-and-drop, backed by a PHP + MySQL server layer for persistent, organized task tracking.</p></div><div class="project-bottom"><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>SQL</span></div></div></div></article>
+            <article class="project-card reveal reveal--delay"><div class="project-visual project-visual--one"><span class="project-visual-label">Hackathon · Azure</span></div><div class="project-info"><div><p class="project-type">05 — Cloud architecture</p><h3>Sky Inventorium</h3><p>A scalable, secure Point-of-Sale system designed at a hackathon on Microsoft Azure — using Cosmos DB for globally-distributed data and Azure Functions for payment and inventory logic.</p></div><div class="project-bottom"><div class="tag-row"><span>Microsoft Azure</span><span>Cosmos DB</span><span>Azure Functions</span><span>Visio</span></div></div></div></article>
           </div>
         </div>
       </section>
 
       <section class="section section--light education-section" id="education">
-        <div class="container education-layout"><div class="section-intro reveal"><p class="section-kicker">05 / Education</p><h2>Grounded in<br /><span>the fundamentals.</span></h2></div><div class="education-card reveal reveal--delay"><div class="education-year">2022<br /><span>—</span><br />2027</div><div><p class="education-school">Ontario Tech University</p><h3>Bachelor of Engineering (Honours)</h3><p class="education-program">Software Engineering</p><p class="education-detail">Expected graduation: April 2027</p></div></div></div>
+        <div class="container education-layout"><div class="section-intro reveal"><p class="section-kicker">05 / Education</p><h2>Grounded in<br /><span>the fundamentals.</span></h2></div><div class="education-stack reveal reveal--delay"><div class="education-card"><div class="education-year">2022<br /><span>—</span><br />2027</div><div><p class="education-school">Ontario Tech University · Oshawa, ON</p><h3>Bachelor of Engineering (Honours)</h3><p class="education-program">Software Engineering</p><p class="education-detail">Expected graduation: April 2027</p></div></div><div class="education-card"><div class="education-year">2022</div><div><p class="education-school">Delhi Public School · Maharashtra, IN</p><h3>High School</h3><p class="education-program">Secondary education</p><p class="education-detail">Completed: May 2022</p></div></div></div></div>
+      </section>
+
+      <section class="section section--dark" id="leadership">
+        <div class="container">
+          <div class="section-heading-row reveal"><div><p class="section-kicker section-kicker--light">06 / Leadership</p><h2>Building teams<br /><span>and events.</span></h2></div><p class="section-note">Roles beyond the code,<br />within the community.</p></div>
+          <div class="leadership-grid">
+            <article class="leadership-card reveal"><div class="leadership-head"><h3>Programming Director</h3><span class="leadership-date">Oct — Nov 2023</span></div><p class="leadership-org">IEC · Engineering Society</p><ul class="experience-list"><li>Coordinated event programming and planning with IEC leadership and new directors.</li><li>Drove onboarding and prep for the Nov 5 IEC competition on a 3-week timeline.</li></ul></article>
+            <article class="leadership-card reveal reveal--delay"><div class="leadership-head"><h3>VP of Operations</h3><span class="leadership-date">Aug — Oct 2023</span></div><p class="leadership-org">NASA Space Apps · Engineering Society</p><ul class="experience-list"><li>Managed logistics, budgeting, and marketing to maximize event outreach.</li><li>Organized technical workshops aligned with NASA innovation guidelines.</li><li>Led on-site operations and volunteer coordination during the 2-day hackathon.</li></ul></article>
+            <article class="leadership-card reveal"><div class="leadership-head"><h3>Class Representative</h3><span class="leadership-date">Sep 2023 — Apr 2024</span></div><p class="leadership-org">Engineering Society</p><ul class="experience-list"><li>Relayed student feedback through regular faculty and EngSoc meetings.</li><li>Addressed academic concerns and supported curriculum-improvement discussions.</li></ul></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light" id="volunteer">
+        <div class="container">
+          <div class="section-heading-row reveal"><div><p class="section-kicker">07 / Volunteer</p><h2>Showing up<br /><span>for the community.</span></h2></div><p class="section-note section-note--dark">Giving time to help<br />others get started.</p></div>
+          <div class="leadership-grid">
+            <article class="leadership-card leadership-card--light reveal"><div class="leadership-head"><h3>Orientation Leader</h3><span class="leadership-date">Sep 1–4, 2023</span></div><p class="leadership-org">University Orientation Week</p><ul class="experience-list"><li>Directed attendees and assisted with event setup and takedown.</li><li>Managed registration and engaged students through spirit activities.</li></ul></article>
+            <article class="leadership-card leadership-card--light reveal reveal--delay"><div class="leadership-head"><h3>Peer Leader</h3><span class="leadership-date">Sep — Dec 2023</span></div><p class="leadership-org">Ontario Tech University</p><ul class="experience-list"><li>Mentored first-year students and connected them with campus resources.</li><li>Led social events and study groups to build community and success.</li></ul></article>
+          </div>
+          <div class="languages-row reveal reveal--delay">
+            <p class="section-kicker">Languages</p>
+            <div class="languages-list"><span><strong>English</strong> · Highly proficient</span><span><strong>French</strong> · A2</span></div>
+          </div>
+        </div>
       </section>
 
       <section class="contact-section section" id="contact">
-        <div class="contact-orbit" aria-hidden="true"></div><div class="container contact-layout"><div class="contact-copy reveal"><p class="section-kicker section-kicker--light">06 / Contact</p><h2>Let’s build something<br /><em>worth talking about.</em></h2><p>Whether you’re hiring, collaborating, or just want to compare notes on software and systems, I’d be glad to hear from you.</p><p class="resume-note">Resume available upon request.</p><div class="contact-links"><a href="https://www.linkedin.com/in/pranav-chaudhari-swe/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/classicpc" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="https://www.instagram.com/_classic_pc_/" target="_blank" rel="noreferrer">Instagram <span>↗</span></a></div></div><form class="contact-form reveal reveal--delay" name="contact" method="POST" data-netlify="true"><input type="hidden" name="form-name" value="contact" /><div class="form-field"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Jane Smith" required /></div><div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="jane@example.com" required /></div><div class="form-field"><label for="message">What’s on your mind?</label><textarea id="message" name="message" rows="4" placeholder="Tell me a little about it..." required></textarea></div><button class="button button--primary button--submit" type="submit">Send message <span aria-hidden="true">↗</span></button></form></div>
+        <div class="contact-orbit" aria-hidden="true"></div><div class="container contact-layout"><div class="contact-copy reveal"><p class="section-kicker section-kicker--light">08 / Contact</p><h2>Let’s build something<br /><em>worth talking about.</em></h2><p>Whether you’re hiring, collaborating, or just want to compare notes on software and systems, I’d be glad to hear from you.</p><p class="resume-note">Resume available upon request.</p><div class="contact-links"><a href="mailto:pranavc2004@gmail.com">Email <span>↗</span></a><a href="https://www.linkedin.com/in/pranav-chaudhari-swe/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/classicpc" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="https://www.instagram.com/_classic_pc_/" target="_blank" rel="noreferrer">Instagram <span>↗</span></a></div></div><form class="contact-form reveal reveal--delay" name="contact" method="POST" data-netlify="true"><input type="hidden" name="form-name" value="contact" /><div class="form-field"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Jane Smith" required /></div><div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="jane@example.com" required /></div><div class="form-field"><label for="message">What’s on your mind?</label><textarea id="message" name="message" rows="4" placeholder="Tell me a little about it..." required></textarea></div><button class="button button--primary button--submit" type="submit">Send message <span aria-hidden="true">↗</span></button></form></div>
       </section>
     </main>
 
